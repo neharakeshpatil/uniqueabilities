@@ -59,11 +59,6 @@ UniqueAbilities/
 │── uniqueabilities.sql # SQL
 │── README.md # Project documentation
 
-yaml
-Copy code
-
----
-
 ## ⚙️ Setup Instructions  
 
 1. Clone or download this repository.  
